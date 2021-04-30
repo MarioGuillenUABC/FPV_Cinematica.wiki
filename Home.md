@@ -33,6 +33,10 @@ En esta segunda implementación utilizamos las formulas de posición instantáne
 
 Para el funcionamiento del juego general se utilizaron las siguientes funciones:
 
+La función de Update se encarga de tomar los datos de los sliders, reiniciar el tiro y del booleano que se encarga del disparo. La funcion FixedUpdate() se encarga de llamar a la función firing cuando es necesario.
+
+![image](https://user-images.githubusercontent.com/81935360/116752705-d3f51e80-a9ba-11eb-8dc9-9e6d2b760187.png)
+
 Dentro de la función firing() se realizan las implementaciones mencionadas anteriormente:
 
 ![image](https://user-images.githubusercontent.com/81935360/116750565-80cd9c80-a9b7-11eb-8e24-3567a429d963.png)
