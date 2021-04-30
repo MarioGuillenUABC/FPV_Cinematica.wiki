@@ -4,3 +4,4 @@ Como el problema indica que el usuario introducirá los valores de la velocidad 
 
 
 ##Implementación: 
+s
