@@ -49,6 +49,10 @@ La función Restart() reinicia todos los valores iniciales para que se pueda rea
 
 ![image](https://user-images.githubusercontent.com/81935360/116750387-3ea45b00-a9b7-11eb-8cc0-31e1f62ec1fa.png)
 
+## Imágenes del juego:
+
+![image](https://user-images.githubusercontent.com/81935360/116752838-0272f980-a9bb-11eb-9576-9a7132379035.png)
+![image](https://user-images.githubusercontent.com/81935360/116752898-1ae31400-a9bb-11eb-9d29-19547a2096cd.png)
 
 
    
