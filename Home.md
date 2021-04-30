@@ -54,5 +54,8 @@ La función Restart() reinicia todos los valores iniciales para que se pueda rea
 ![image](https://user-images.githubusercontent.com/81935360/116752838-0272f980-a9bb-11eb-9576-9a7132379035.png)
 ![image](https://user-images.githubusercontent.com/81935360/116752898-1ae31400-a9bb-11eb-9d29-19547a2096cd.png)
 
+## Notas:
 
+La percepción de velocidad cuando no se tiene un punto de referencia en el fondo es un poco difícil de apreciar.
+Los valores simulados aveces se alejan un poco de los valores reales. 
    
