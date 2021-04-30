@@ -28,4 +28,23 @@ Posteriormente a lo largo del programa se actualizaban los valores de el vector 
 En esta segunda implementación utilizamos las formulas de posición instantánea para tiro horizontal de forma directa, se utiliza el mismo cronometro que se utiliza para desplegar el tiempo simulado final para proporcionar el valor de la variable tiempo dentro de las formulas. 
 
 ![image](https://user-images.githubusercontent.com/81935360/116749883-7363e280-a9b6-11eb-80cc-62143181d91d.png)
+
+### Funciones extra:
+
+Para el funcionamiento del juego general se utilizaron las siguientes funciones:
+
+Dentro de la función firing() se realizan las implementaciones mencionadas anteriormente:
+
+![image](https://user-images.githubusercontent.com/81935360/116750565-80cd9c80-a9b7-11eb-8e24-3567a429d963.png)
+
+La función Calcular() se encarga de desplegar los valores reales de el ejercicio y desplegar tanto estos como los valores obtenidos por la simulación:
+
+![image](https://user-images.githubusercontent.com/81935360/116750317-1f0d3280-a9b7-11eb-9025-ecfdf5a9c276.png)
+
+La función Restart() reinicia todos los valores iniciales para que se pueda realizar un nuevo tiro sin reiniciar el programa:
+
+![image](https://user-images.githubusercontent.com/81935360/116750387-3ea45b00-a9b7-11eb-8cc0-31e1f62ec1fa.png)
+
+
+
    
